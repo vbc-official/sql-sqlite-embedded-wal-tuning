@@ -1,0 +1,17 @@
+{
+  "name": "sql-sqlite-embedded-wal-tuning",
+  "displayName": "Production SQLite Tuning with WAL Mode, Litestream, and Pragmas (Tinh chỉnh SQLite Production với WAL Mode, Litestream và Pragmas)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-sqlite-embedded-wal-tuning",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Production SQLite Tuning with WAL Mode, Litestream, and Pragmas | Tinh chỉnh SQLite Production với WAL Mode, Litestream và Pragmas - Cấu hình SQLite cho dịch vụ web production đơn node",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-sqlite-embedded-wal-tuning (Tinh chỉnh SQLite Production với WAL Mode, Litestream và Pragmas) to my current task",
+    "Validate inputs and checklist for sql-sqlite-embedded-wal-tuning"
+  ]
+}
